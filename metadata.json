@@ -1,0 +1,6 @@
+{
+  "name": "ডুবে গেলাম ভাসছি (Dube Gelam Vaschi)",
+  "description": "বাংলাদেশের ভাইরাল মিম 'ডুবে গেলাম ভাসছি' অনুপ্রাণিত একটি মজার ২ডি আর্কেড টিকে থাকার খেলা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
